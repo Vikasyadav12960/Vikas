@@ -1,1 +1,5 @@
-# Empty Repo need to change in furthur and i need to use it as for the other projects 
+# Vikas
+
+This repository is reserved for a future project. The current contents are this note and a Git ignore file.
+
+For existing projects, visit [my GitHub profile](https://github.com/Vikasyadav12960).
